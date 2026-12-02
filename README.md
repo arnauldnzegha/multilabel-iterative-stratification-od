@@ -31,28 +31,6 @@ If you already have a Tomato-Village clone:
 python build_dataset.py --upstream-dir /path/to/Tomato-Village --verify
 ```
 
-## Audit and split another dataset
-
-`audit_split.py` applies the audit and the split to any **YOLO object-detection** dataset
-(one `.txt` per image, `class x y w h`). The input folder is only read.
-
-```bash
-python audit_split.py /path/to/dataset --audit-only          # audit only
-python audit_split.py /path/to/dataset                       # audit + 70/15/15 split
-python audit_split.py /path/to/dataset --ratios 0.8 0.1 0.1 --names classes.txt
-```
-
-Output in `results/<dataset name>/`:
-
-| Folder | Content |
-|---|---|
-| `audit/` | `audit_report.json`, `issues.csv`, `cross_split_near_duplicates.csv`, `class_statistics_original.csv`; on source images: `source_class_statistics.csv`, `class_distribution.png`, `duplicate_families.csv`, `duplicate_families/*.jpg` (visual check), `inconsistent_families.csv` (families whose images do not contain the same classes) |
-| `dataset/` | new `train/ val/ test/` (images, labels), `dataset.yaml`, COCO annotations |
-| `split/` | split assignment, pHash groups, per-class counts, outliers, stability across seeds |
-| `metadata/` | `file_mapping.csv`, `removed_files.csv`, per-class statistics, checksums, `build_info.json` |
-
-
-
 ## Output
 
 ```
@@ -90,6 +68,29 @@ the per-class target of 1.74 %, no pHash group shared between splits.
 
 With `--with-original`, the original Tomato-Village split (with leakage) is also exported as
 `original-leaky-dataset/`, for comparison.
+
+
+
+## Audit and split another dataset
+
+`audit_split.py` applies the audit and the split to any **YOLO object-detection** dataset
+(one `.txt` per image, `class x y w h`). The input folder is only read.
+
+```bash
+python audit_split.py /path/to/dataset --audit-only          # audit only
+python audit_split.py /path/to/dataset                       # audit + 70/15/15 split
+python audit_split.py /path/to/dataset --ratios 0.8 0.1 0.1 --names classes.txt
+```
+
+Output in `results/<dataset name>/`:
+
+| Folder | Content |
+|---|---|
+| `audit/` | `audit_report.json`, `issues.csv`, `cross_split_near_duplicates.csv`, `class_statistics_original.csv`; on source images: `source_class_statistics.csv`, `class_distribution.png`, `duplicate_families.csv`, `duplicate_families/*.jpg` (visual check), `inconsistent_families.csv` (families whose images do not contain the same classes) |
+| `dataset/` | new `train/ val/ test/` (images, labels), `dataset.yaml`, COCO annotations |
+| `split/` | split assignment, pHash groups, per-class counts, outliers, stability across seeds |
+| `metadata/` | `file_mapping.csv`, `removed_files.csv`, per-class statistics, checksums, `build_info.json` |
+
 
 ## What `build_dataset.py` does
 
