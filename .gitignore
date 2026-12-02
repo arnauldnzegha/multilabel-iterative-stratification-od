@@ -1,0 +1,6 @@
+# Outputs of build_dataset.py and the downloaded Tomato-Village clone (images: do not commit)
+datasets/
+.cache/
+__pycache__/
+*.pyc
+.venv/

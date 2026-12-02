@@ -1,0 +1,10 @@
+# Versions used to produce the reference build (Python 3.13).
+# Other versions probably work, but the pHash split and the augmented images may then differ slightly:
+# keep these versions for an exact reproduction.
+numpy==2.5.3
+scipy==1.18.1
+pillow==12.3.0
+imagehash==4.3.2
+albumentations==2.0.8
+opencv-python-headless==5.0.0.93
+pyyaml==6.0.3

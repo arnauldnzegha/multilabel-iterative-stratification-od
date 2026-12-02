@@ -1,0 +1,9 @@
+class,train_count,val_count,test_count,train_share,val_share,test_share,total
+Early_blight,0,0,0,0,0,0,0
+Healthy,0,0,0,0,0,0,0
+Late blight,354,82,74,0.6941,0.1608,0.1451,510
+Leaf miner,9884,2118,2116,0.7001,0.15,0.1499,14118
+Magnesium deficiency,1440,312,307,0.6994,0.1515,0.1491,2059
+Nitrogen deficiency,153,31,37,0.6923,0.1403,0.1674,221
+Potassium deficiency,101,22,21,0.7014,0.1528,0.1458,144
+Spotted wilt virus,2858,613,606,0.701,0.1504,0.1486,4077
