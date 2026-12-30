@@ -1,4 +1,4 @@
-# Tomato-Village OD — leakage-free rebuild
+# Multi-label iterative stratification for object detection: a leakage-free rebuild of Tomato-Village
 
 This repository rebuilds, from the public **Tomato-Village** repository (variant C, object detection), every
 dataset used in our study:
