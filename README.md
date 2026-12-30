@@ -35,7 +35,7 @@ python build_dataset.py --upstream-dir /path/to/Tomato-Village --verify
 
 ```
 datasets/
-├── source_dataset/                       leakage-free split, no augmentation
+├── final_dataset/                       leakage-free split, no augmentation
 │   ├── dataset.yaml
 │   ├── train_annotations.json            COCO annotations (also val_ and test_)
 │   ├── train/  images/ (1,244)  labels/
@@ -143,6 +143,7 @@ utils/augmentation.py   aligned offline augmentation (uniform and class-aware)
 utils/yolo2coco.py      YOLO -> COCO conversion
 utils/export.py         dataset.yaml, statistics, checksums, environment
 reference/              reference split and label checksums used by --verify
+notebooks/              YOLO26n and RT-DETRv2 (training and test)
 ```
 
 ## Use with Ultralytics
@@ -161,5 +162,12 @@ The images and annotations come from Tomato-Village. This repository does not re
 repository does not state a licence at the time of writing: check it before redistributing the rebuilt data.
 If you use these data, cite the original article:
 
-> Gehlot, M., Saxena, R.K. & Gandhi, G.C. "Tomato-Village": a dataset for end-to-end tomato disease detection
-> in a real-world environment. *Multimedia Systems* (2023). https://doi.org/10.1007/s00530-023-01158-y
+
+> Gehlot, M., Saxena, R.K. & Gandhi, G.C. "Tomato-Village": a dataset for end-to-end
+> tomato disease detection in a real-world environment. *Multimedia Systems* (2023).
+> https://doi.org/10.1007/s00530-023-01158-y
+
+> Nzegha Fountsop, A., Fendji Kedieng Ebongue, J. L., Nkenlifack, M. J. A.,
+> Ndemaze, W. K. B. & Nana Kouassi, H. M. Tomato-Village-OD: a source-level, stratified
+> train/validation/test split of the Tomato-Village object detection dataset
+> (Version 2.0.0). Zenodo (2026).
