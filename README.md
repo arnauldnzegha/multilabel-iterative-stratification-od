@@ -21,10 +21,6 @@ pip install -r requirements.txt
 python build_dataset.py --verify
 ```
 
-Requirements: `git`, about 12 GB of free disk space (download of variant C, about 5 GB, plus the generated
-datasets) and a few tens of minutes, mostly for the download. The Tomato-Village clone is kept in `.cache/`
-and reused by later runs.
-
 If you already have a Tomato-Village clone:
 
 ```bash
