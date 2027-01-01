@@ -163,7 +163,4 @@ If you use these data, cite the original article:
 > tomato disease detection in a real-world environment. *Multimedia Systems* (2023).
 > https://doi.org/10.1007/s00530-023-01158-y
 
-> Nzegha Fountsop, A., Fendji Kedieng Ebongue, J. L., Nkenlifack, M. J. A.,
-> Ndemaze, W. K. B. & Nana Kouassi, H. M. Tomato-Village-OD: a source-level, stratified
-> train/validation/test split of the Tomato-Village object detection dataset
-> (Version 2.0.0). Zenodo (2026).
+> Nzegha Founstop, A., Fendji Kedieng Ebongue, J. L., Nkenlifack, M. J. A., Ndemaze, W. K. B., & Nana Kouassi, H. M. (2027). Tomato-Village-OD-corrected: a >leakage-free split of the Tomato-Village object detection variant (Version 1.0.0) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.25840371
